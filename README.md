@@ -20,7 +20,7 @@ VR 게임 한글 패치들을 모아둔 저장소입니다.
 * **Zero Caliber 2 Remastered KR patch**  
   * 릴리즈 페이지: [바로가기](https://github.com/alsdud95920-sys/KRpatch-VR/releases/tag/ZeroCaliber-2-Remastered-KOR)  
   * 설치 방법: 원본 파일 백업 권장 후 `한글패치_설치.cmd` 실행
-
+  * 플레이 영상: [유튜브 보기](https://youtu.be/id-Ha_Rb5KY?si=soDSkVco2nf5p-Ba)
 * **10MP KRpatch**  
   * 릴리즈 페이지: [바로가기](https://github.com/alsdud95920-sys/KRpatch-VR/releases/tag/1.0)  
   * 설치 방법: `install.bat` 더블 클릭 (한글 출력 시 약 0.4초 딜레이 있음)
