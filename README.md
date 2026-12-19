@@ -24,3 +24,6 @@ VR 게임 한글 패치들을 모아둔 저장소입니다.
 * **10MP KRpatch**  
   * 릴리즈 페이지: [바로가기](https://github.com/alsdud95920-sys/KRpatch-VR/releases/tag/1.0)  
   * 설치 방법: `install.bat` 더블 클릭 (한글 출력 시 약 0.4초 딜레이 있음)
+* **tales of glory KR patch**  
+  * 릴리즈 페이지: [바로가기](https://github.com/alsdud95920-sys/KRpatch-VR/releases/tag/tales_of_glory-kor)  
+  * 설치 방법: `install.bat` 더블 클릭 (한글 출력 시 약 0.4초 딜레이 있음)
